@@ -1,1 +1,2 @@
 # Virtual-Tourism-Management-System
+Developed a full-stack web application that provides comprehensive tourism services, including destination search, hotel and transport booking, itinerary generation, and user authentication. Implemented the front end using React.js, with Node.js and PHP handling backend logic and API integrations. Utilized SQL for relational database management, enabling real-time data retrieval and secure storage. Focused on building a responsive UI, secure payment integration, and scalable architecture.
